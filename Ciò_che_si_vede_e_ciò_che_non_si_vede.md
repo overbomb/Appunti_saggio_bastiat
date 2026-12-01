@@ -246,7 +246,7 @@ La legge, in questo caso, non ha creato nuova ricchezza. Ha semplicemente trasfe
 - la quantità di ferro disponibile rimane invariata;
 - diminuisce il denaro che gli acquirenti possono destinare ad altri beni.
 
-**##### Si tratta quindi di un’ingiustizia perpetrata attraverso la legge: alcuni ottengono un vantaggio a spese di altri, senza che venga prodotto nulla di nuovo.**
+**Si tratta quindi di un’ingiustizia perpetrata attraverso la legge: alcuni ottengono un vantaggio a spese di altri, senza che venga prodotto nulla di nuovo.**
 
 **La violenza non produce: distrugge o trasferisce ciò che già esiste.**
 
@@ -441,7 +441,9 @@ Immaginiamo che lo Stato francese decida di stanziare 50 milioni per costruire p
 Si potrebbe sostenere:
 
 «Con questa spesa avremo dato lavoro ai lavoratori francesi, incoraggiato il lavoro africano e prodotto soltanto profitti».
-<br/>Ciò è vero se si considerano solo i 50 milioni soltanto a partire dal momento in cui lo stato li spende, se si osserva dove vanno e non da dove vengono; se si tiene conto soltanto del bene che faranno uscendo dalle casse dello stato e non dal male o dal bene non prodotto facendoli entrare nelle casse dello stato.
+
+
+Ciò è vero se si considerano solo i 50 milioni soltanto a partire dal momento in cui lo stato li spende, se si osserva dove vanno e non da dove vengono; se si tiene conto soltanto del bene che faranno uscendo dalle casse dello stato e non dal male o dal bene non prodotto facendoli entrare nelle casse dello stato.
 <br/>La casa, il lavoro, il porto generato in Africa è ciò che si vede, ma c’è altro che non si vede.
 <br/><br/><br/
 
