@@ -5,9 +5,9 @@ Ciò che si vede e ciò che non si vede - Bastiat
 
 Nella sfera economica, un atto, un’abitudine, un’istituzione, una legge non generano solo un effetto ma una serie di effetti.
 
-Di questi effetti, il primo è immediato con la sua causa: **si vede**, gli altri si sviluppano successivamente: **non si vedono**; va bene se li si può prevedere.
+Di questi effetti, il primo è immediato con la sua causa: **si vede**, gli altri si sviluppano successivamente: **non si vedono**; va bene se li si può **prevedere**.
 
-Secondo Bastiat, qui sta tutta la differenza tra un cattivo economista ed un buon economista: uno si limita all’effetto visibile mentre l’altro tiene conto dell’effetto che si vede e di quelli che occorre prevedere.
+Secondo Bastiat, qui sta tutta la differenza tra un **cattivo economista** ed un **buon economista**: uno si limita all’effetto visibile mentre l’altro tiene conto dell’effetto che si vede e di quelli che occorre prevedere.
 
 Questa differenza è sostanziale. Spesso la conseguenza immediata è favorevole e le successive sono funeste o viceversa. Da qui consegue che un buon economista persegue un grande bene futuro a rischio di un piccolo male immediato. Il cattivo economista invece persegue un piccolo bene immediato che sarà seguito da un grande male futuro.
 
@@ -16,31 +16,31 @@ Secondo Bastiat:
 Quando una persona considera soltanto l’effetto immediato e visibile di un’azione, senza riuscire a riconoscere le conseguenze successive e nascoste, può adottare comportamenti dannosi non solo per istinto o abitudine, ma anche dopo averli valutati razionalmente.
 Finché il privato vede solo ciò che gli viene mostrato e non vede ciò che è nascosto, rimarrà imbrogliato.
 
-I 12 capitoli di ciò che si vede e ciò che non si vede:
+<mark>I 12 capitoli di ciò che si vede e ciò che non si vede:</mark>
 
 <details>
 <summary><b>1. Il vetro rotto</b></summary>
 
-Il figlio di Mario Rossi rompe il vetro di una finestra. Ora Mario Rossi dovrà far riparare il vetro da un vetraio spendendo 100 soldi.
+<mark>Il figlio di Mario Rossi rompe il vetro di una finestra. Ora Mario Rossi dovrà far riparare il vetro da un vetraio spendendo 100 soldi.</mark>
 
-Ciò che si vede è che questo incidente ha portato 100 soldi all’industria del vetro.
+⚠️ Ciò che **si vede** è che questo incidente ha portato 100 soldi all’industria del vetro.
 
-Non si vede però che ora che Mario ha speso 100 soldi per riparare il vetro, non può più spenderli per nessuna altra industria. Non si vede che se suo figlio non avesse rotto il vetro lui avrebbe speso quei 100 soldi per comprare delle scarpe e dei nuovi libri per esempio. Avrebbe fatto di quei 100 soldi un uso qualunque.
+✅ **NON si vede** però che ora che Mario ha speso 100 soldi per riparare il vetro, non può più spenderli per nessuna altra industria. Non si vede che se suo figlio non avesse rotto il vetro lui avrebbe speso quei 100 soldi per comprare delle scarpe e dei nuovi libri per esempio. Avrebbe fatto di quei 100 soldi un uso qualunque.
 
-Non si vede che nell’industria in generale, se si considera ciò che si vede un fatto positivo e ciò che non si vede un fatto negativo, non c’è nessun interesse per l’industria generale che dei vetri si rompano o meno.
+✅ **Non si vede** che nell’industria in generale, se si considera ciò che si vede un fatto positivo e ciò che non si vede un fatto negativo, non c’è nessun interesse per l’industria generale che dei vetri si rompano o meno.
 
-Non si vede che nell’ipotesi che l’incidente non sia successo ed il vetro non si fosse rotto, Mario avrebbe il vetro, più delle nuove scarpe ed un nuovo libro.
+✅ **Non si vede** che nell’ipotesi che l’incidente non sia successo ed il vetro non si fosse rotto, Mario avrebbe il vetro, più delle nuove scarpe ed un nuovo libro.
 
-Non si vede che siccome Mario Rossi fa parte della società, tenendo conto dei suoi lavori e dei suoi vantaggi, si può concludere che la società ha perso il valore di un vetro rotto.
+✅ **Non si vede** che siccome Mario Rossi fa parte della società, tenendo conto dei suoi lavori e dei suoi vantaggi, si può concludere che la società ha perso il valore di un vetro rotto.
 
-“La società perde il valore delle cose inutilmente distrutte.”
+**“La società perde il valore delle cose inutilmente distrutte.”**
 
-In questo esempio non esistono solo 2 persone coinvolte, ma almeno 3:
+<mark>In questo esempio non esistono solo 2 persone coinvolte, ma almeno 3:</mark>
 
-1. Mario Rossi costretto dal danno di godere di un solo vantaggio anziché 2
+1. **Mario Rossi** costretto dal danno di godere di un solo vantaggio anziché 2
 
-Il vetraio che in questo esempio mostra come la sua industria sia incoraggiata dal danno del cliente
-Il ciabattino (o qualsiasi altro mestiere) il cui lavoro è scoraggiato dall’incidente
+2. Il **vetraio** che in questo esempio mostra come la sua industria sia incoraggiata dal danno del cliente
+3. Il **ciabattino** (o qualsiasi altro mestiere) il cui lavoro è scoraggiato dall’incidente
 
 Quest’ultimo tende a non essere mai preso in considerazione, pur essendo un elemento essenziale della questione.
 
@@ -48,23 +48,27 @@ Quest’ultimo tende a non essere mai preso in considerazione, pur essendo un el
 <details>
 <summary><b>2. Licenziamento</b></summary>
 
-Un deputato propone di licenziare 100 mila uomini per alleviare i contribuenti di 100 milioni di soldi.
+<mark>Un deputato propone di licenziare 100 mila uomini per alleviare i contribuenti di 100 milioni di soldi.</mark>
 
-Ciò che si vede è che questi 100 mila uomini sono fondamentali per la sicurezza nazionale, il loro licenziamento potrebbe creare rischi.
 
-Ciò che si vede è che lo stato è un bene che continua a dare lavoro a 100 mila uomini.
+⚠️ Ciò che **si vede** è che questi 100 mila uomini sono fondamentali per la sicurezza nazionale, il loro licenziamento potrebbe creare rischi.
 
-Ciò che si vede è che l’esercito consuma vino, vestiti, armi, ed espande così l’attività delle fabbriche e delle industrie.
 
-Ciò che si vede è che cento mila uomini costano al contribuente 100 milioni e vivono e fanno vivere i loro fornitori fino alla concorrenza di 100 milioni.
+⚠️ Ciò che **si vede** è che lo stato è un bene che continua a dare lavoro a 100 mila uomini.
 
-Non si vede che questi 100 milioni di soldi, non fanno vivere i contribuenti e tutti i loro fornitori fino alla concorrenza di 100 milioni.
 
-Non si vede che quelle 100 mila persone prelevate per l’esercito, non stanno producendo alcunché, sono tolte dalla produzione e dal lavoro. Se non fossero state prelevate, starebbero producendo 300 giorni l’anno, al contrario sono improduttivi per 365 giorni l’anno.
+⚠️ Ciò che **si vede** è che l’esercito consuma vino, vestiti, armi, ed espande così l’attività delle fabbriche e delle industrie.
 
-Non si vede che una volta svolto il licenziamento dei 100 mila soldati, i 100 milioni rimarranno nelle tasche dei contribuenti.
 
-Non si vede che prima i contribuenti versavano 100 milioni di soldi per non fare nulla, ora dopo il licenziamento, pagheranno i beni ed i servizi creati anche dal loro lavoro.
+⚠️ Ciò che **si vede** è che cento mila uomini costano al contribuente 100 milioni e vivono e fanno vivere i loro fornitori fino alla concorrenza di 100 milioni.
+
+✅ **Non si vede** che questi 100 milioni di soldi, non fanno vivere i contribuenti e tutti i loro fornitori fino alla concorrenza di 100 milioni.
+
+✅ **Non si vede** che quelle 100 mila persone prelevate per l’esercito, non stanno producendo alcunché, sono tolte dalla produzione e dal lavoro. Se non fossero state prelevate, starebbero producendo 300 giorni l’anno, al contrario sono improduttivi per 365 giorni l’anno.
+
+✅ **Non si vede** che una volta svolto il licenziamento dei 100 mila soldati, i 100 milioni rimarranno nelle tasche dei contribuenti.
+
+✅ **Non si vede** che prima i contribuenti versavano 100 milioni di soldi per non fare nulla, ora dopo il licenziamento, pagheranno i beni ed i servizi creati anche dal loro lavoro.
 
 </details>
 <details>
