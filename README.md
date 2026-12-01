@@ -3,4 +3,4 @@
 
 Condivido gli appunti del saggio di Bastiat, ne consiglio la lettura che ho trovato interessante e divertente :)
 
-[apunti](Ciò_che_si_vede_e_ciò_che_non_si_vede.md)
+[appunti](Ciò_che_si_vede_e_ciò_che_non_si_vede.md)
