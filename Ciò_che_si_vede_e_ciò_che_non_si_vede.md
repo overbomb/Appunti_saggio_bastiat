@@ -14,7 +14,7 @@ Secondo Bastiat:
 Quando una persona considera soltanto l’effetto immediato e visibile di un’azione, senza riuscire a riconoscere le conseguenze successive e nascoste, può adottare comportamenti dannosi non solo per istinto o abitudine, ma anche dopo averli valutati razionalmente.
 Finché il privato vede solo ciò che gli viene mostrato e non vede ciò che è nascosto, rimarrà imbrogliato.
 
-### <mark>I 12 capitoli di ciò che si vede e ciò che non si vede:</mark>
+## <mark>I 12 capitoli di ciò che si vede e ciò che non si vede:</mark>
 
 
 <details>
